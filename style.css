@@ -148,7 +148,13 @@ footer {
         font-size: 15px;
     }
 
-
+ .profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f8a7c8;
+}
 
 
 
